@@ -1,0 +1,1 @@
+// Intall the nodemon package using the cmd : npm i nodemon
